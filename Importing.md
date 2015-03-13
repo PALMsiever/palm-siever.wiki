@@ -1,9 +1,9 @@
-PALMsiever supports a variety of different file formats out-of-the-box. They are all imported using the "File/Import" menu (see Fig. 1). If your format is not present, you can easily extend it (see [ExtendingPALMsiever](ExtendingPALMsiever.md)).
+PALMsiever supports a variety of different file formats out-of-the-box. They are all imported using the "File/Import" menu (see Fig. 1). If your format is not present, you can easily extend it (see [ExtendingPALMsiever](ExtendingPALMsiever)).
 
-> <img src='https://palm-siever.googlecode.com/svn/wiki/images/ImportMenu.png'>
+> <img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/ImportMenu.png'>
 <b>Fig. 1. The import menu in PALMsiever shows all supported formats.</b></li></ul>
 
-Table 1 shows a list of all currently supported file formats. Please refer to <a href='ExtendingPALMsiever.md'>Extending PALMsiever</a> to find out how to add support for additional file formats.<br>
+Table 1 shows a list of all currently supported file formats. Please refer to <a href='ExtendingPALMsiever'>Extending PALMsiever</a> to find out how to add support for additional file formats.<br>
 <br>
 <b>Table 1. The list of supported file formats</b>
 <table><thead><th> <i>Software</i> </th><th> <i>Extension</i> </th><th> <i>Notes</i> </th></thead><tbody>
