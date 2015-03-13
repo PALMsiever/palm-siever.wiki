@@ -1,1 +1,1 @@
-[Home](Home) | [Install](Installation)
+[Home](Home) | [Install](InstallationGuide)
