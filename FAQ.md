@@ -2,9 +2,11 @@ This is a collection of Frequently Asked Questions. If you still can't find help
 
 ### How do I insert the image into a presentation? ###
 
-A. You can copy the current rendering, at the current resolution to the system clipboard by using the "Edit/Copy" menu item, then pasting it into your presentation.
+You have two possibilities:
 
-B. You can save the image into a TIFF file, then open it with a program that supports 16-bit TIFF files.
+1. You can copy the current rendering, at the current resolution to the system clipboard by using the "Edit/Copy" menu item, then pasting it into your presentation.
+
+2. You can save the image into a TIFF file, then open it with a program that supports 16-bit TIFF files.
 
 ### Can I make a video out of my data? ###
 
