@@ -1,15 +1,15 @@
-# Aug 29 2012 #
+###  Aug 29 2012 #
 
 First version!
 
-# Sep 6 2012 #
+### Sep 6  2012 #
 
 Added a few features for plugin support.
 
   * new `getX`, `getY`, `getZ` and `getSubset` functions in the `lib` directory let you write plugins more easily. As an example, `plot3D.m` uses these three functions to generate a 3D scatterplot of the data shown in the window.
   * `fetch` also exposed. Can be used to retrieve a variable from the workspace. Use of this function is encouraged, as it future-proofs changes.
 
-# Nov 23 2012 #
+### Nov 23 2012 #
 Version 1.0.2 alpha (  -[r36](https://github.com/tp81/palm-siever/tree/88ac4cad53752d5143a6583ad3e71e9a8b812817))
 
 Added file import and output!
@@ -18,7 +18,7 @@ Added file import and output!
   * new file import and export. Supports a variety of ascii-based formats
 
 
-# Mar 22 2013 #
+### Mar 22 2013 #
 Version 1.1 alpha ([r37](https://github.com/tp81/palm-siever/tree/277b2803602455e7950443bd0285df1e33a558cc)-[r59](https://github.com/tp81/palm-siever/tree/379008cd323fc00968b9eedb898f850f6b1ae335))
 
 Many new features:
@@ -41,7 +41,7 @@ New plugins
   * generic\_command.m
   * a plugin to tune the limits to achieve a specified pixels size
 
-# Apr 09 2014 #
+### Apr 09 2014 #
 Version 1.2 alpha ([r60](https://github.com/tp81/palm-siever/tree/b1f1a16fc161af8e91baa1bac20d48ed164eef82)-[r99](https://github.com/tp81/palm-siever/tree/af871e625c6edd43265948f2a0322cc608a1fc26))
 
   * Some bug exterminating
@@ -50,17 +50,17 @@ Version 1.2 alpha ([r60](https://github.com/tp81/palm-siever/tree/b1f1a16fc161af
   * FIRE
   * new double Gaussian fitting plugin
 
-# Aug 12 2014 #
+### Aug 12 2014 #
   * Fixed a bug affecting grouping and other plugins
   * Added lots of documentation to the Wiki!
 
-# Aug 18 2014 #
+### Aug 18 2014 #
   * New Tracer plugin, replacing functionality in the Trace menu
 
-# Aug 20 2014 #
+### Aug 20 2014 #
   * Fixed a bug in the Z\_cross\_section plugin.
 
-# Sep 04 2014 #
+### Sep 04 2014 #
   * removed spurious plugins-test from repository
   * solved bug in grouping.m due to inputdlg
   * fixed bug in show-trace for Tracer plugin
