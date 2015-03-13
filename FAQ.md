@@ -1,4 +1,4 @@
-This is a collection of Frequently Asked Questions. If you still can't find help, have a look at the [Who to ask](WhoToAsk.md) page.
+This is a collection of Frequently Asked Questions. If you still can't find help, have a look at the [Who to ask](WhoToAsk) page.
 
 ### How do I insert the image into a presentation? ###
 
