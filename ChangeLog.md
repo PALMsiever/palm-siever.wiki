@@ -10,7 +10,7 @@ Added a few features for plugin support.
   * `fetch` also exposed. Can be used to retrieve a variable from the workspace. Use of this function is encouraged, as it future-proofs changes.
 
 # Nov 23 2012 #
-Version 1.0.2 alpha (  -[r36](https://code.google.com/p/palm-siever/source/detail?r=36))
+Version 1.0.2 alpha (  -[r36](https://github.com/tp81/palm-siever/tree/88ac4cad53752d5143a6583ad3e71e9a8b812817))
 
 Added file import and output!
 
@@ -19,7 +19,7 @@ Added file import and output!
 
 
 # Mar 22 2013 #
-Version 1.1 alpha ([r37](https://code.google.com/p/palm-siever/source/detail?r=37)-[r59](https://code.google.com/p/palm-siever/source/detail?r=59))
+Version 1.1 alpha ([r37](https://github.com/tp81/palm-siever/tree/277b2803602455e7950443bd0285df1e33a558cc)-[r59](https://github.com/tp81/palm-siever/tree/379008cd323fc00968b9eedb898f850f6b1ae335))
 
 Many new features:
 
@@ -42,7 +42,7 @@ New plugins
   * a plugin to tune the limits to achieve a specified pixels size
 
 # Apr 09 2014 #
-Version 1.2 alpha ([r60](https://code.google.com/p/palm-siever/source/detail?r=60)-[r99](https://code.google.com/p/palm-siever/source/detail?r=99))
+Version 1.2 alpha ([r60](https://github.com/tp81/palm-siever/tree/b1f1a16fc161af8e91baa1bac20d48ed164eef82)-[r99](https://github.com/tp81/palm-siever/tree/af871e625c6edd43265948f2a0322cc608a1fc26))
 
   * Some bug exterminating
   * new 3D isosurface plugin
