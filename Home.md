@@ -22,13 +22,13 @@ You can get started by following these screencasts showing how to install and ru
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=0TLuuV6Z0ac' target='_blank'><img src='http://img.youtube.com/vi/0TLuuV6Z0ac/0.jpg' width='425' height=344 /></a>
 
-If you find any bugs, please report them via the [tracker](https://code.google.com/p/palm-siever/issues/list).
+If you find any bugs, please report them via the [tracker](https://github.com/tp81/palm-siever/issues).
 
 Enjoy!
 
 Thomas Pengo <br>Seamus Holden<br>
 <br>
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/Screenshot-20140904.png' width='800'>
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Screenshot-20140904.png' width='800'>
 
 <p align='right'>
 <img src='http://www.gnu.org/graphics/gplv3-127x51.png' />
