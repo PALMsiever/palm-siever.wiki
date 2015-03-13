@@ -1,7 +1,7 @@
 The PALMsiever platform has been designed for the **visualization and analysis of single-molecule localization microscopy data**. It includes _interactive browsing_, _filtering_ and _analysis_, plus the ability to _extend_ its functionality through plugins.
 
 Features:
-  * [Rendering](Rendering.md) : histogram, smoothed histogram, scatter, delaunay, color-coded 3D
+  * [Rendering] : histogram, smoothed histogram, scatter, delaunay, color-coded 3D
   * [smart import of tabular data](Importing.md)
   * [interactive slicing with any variable](Sieving.md)
   * [plugins](Plugins.md)
