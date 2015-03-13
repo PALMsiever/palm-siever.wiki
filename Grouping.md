@@ -1,5 +1,3 @@
-# Grouping #
-
 Grouping is the operation by which localizations appearing in consecutive frames are 'grouped' into a single localization.
 
 PALMsiever allows two steps in the process. The first step identifies potential localizations belonging to the same molecule and assigns an ID to each group. The second keeps a single representative localization for each group, by averaging the position of all the members.
