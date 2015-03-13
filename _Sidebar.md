@@ -1,18 +1,18 @@
-  * [Help Homepage]
-  * [WhoToAsk Who to ask for help]
+  * [Homepage](Help)
+  * [Who to ask for help](WhoToAsk)
   * User Guide
     * Installation
-      * [InstallationGuide Installation Guide]
-      * [NoDipImage Install without DipImage]
-    * [QuickTour A quick tour]
-    * [Importing Importing data]
-    * [Rendering]
-    * [Sieving]
-    * [Grouping]
-    * [GUIreference GUI reference]
-    * [Plugins]
+      * [Installation Guide](InstallationGuide)
+      * [Install without DipImage](NoDipImage)
+    * [A quick tour](QuickTour)
+    * [Importing data](Importing)
+    * [Rendering](Rendering)
+    * [Sieving](Sieving)
+    * [Grouping](Grouping)
+    * [GUI reference](GUIreference)
+    * [Plugins](Plugins)
   * Developer Guide
-    * [ExtendingPALMsiever Extending PALMsiever]
-    * [FunctionReference Function reference]
-  * [FAQ]
-  * [ChangeLog]
+    * [Extending PALMsiever](ExtendingPALMsiever)
+    * [Function reference](FunctionReference)
+  * [FAQ](FAQ)
+  * [ChangeLog](ChangeLog)
