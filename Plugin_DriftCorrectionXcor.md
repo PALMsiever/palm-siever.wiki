@@ -12,11 +12,11 @@ NB: Cross-correlation based drift correction is generally less reliable than the
 
 Let's drift correct some microtubules! Example dataset: "Tubulin-Alexa647 with fiducials.mat"
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/DriftCorrectionXCor_microtubulesExample.png' alt='Cross-correlation drift correction example data' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/DriftCorrectionXCor_microtubulesExample.png' alt='Cross-correlation drift correction example data' />
 
 Opening up the plugin we see the following dialogue:
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/DriftCorrectionXCor_screenshot.png' alt='Drift correction screenshot' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/DriftCorrectionXCor_screenshot.png' alt='Drift correction screenshot' />
 
 To perform drift correction, you need to set the following parameters:
   * **Min Pts/ Area**: This is the minimum density of localizations required to form a sub-image. If there are not enough localizations, the cross-correlation amplitude will be very low, and it will not be possible to localize the peak. If this happens the drift graph will usually (but not always!) show lots of random spikes in measured drift. Generally **50 - 100 locs/ um<sup>2</sup>** works reasonable well. The units here are locs/ (unit area)<sup>2</sup> so depending on your data format you may need to convert this value to the appropriate distance units. Here, the data was analysed using RapidStorm, which outputs distance units of nm, so the right value is 50E-6 locs/ nm<sup>2</sup>.
@@ -26,7 +26,7 @@ To perform drift correction, you need to set the following parameters:
 
 If you leave "Show drift graph" ticked, and click "Correct drift", the data will be drift corrected and you should see the resulting drift graph:
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/DriftCorrectionXCor_DriftPlot.png' alt='Cross-correlation drift estimate' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/DriftCorrectionXCor_DriftPlot.png' alt='Cross-correlation drift estimate' />
 
 
 Notes:
