@@ -10,6 +10,7 @@ The histogram is shown as soon as you click on any cell of the parameter you wis
 
 > <img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Histogram_example1_squashedLeft.png' width='60%'>
 <blockquote><img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Histogram_example1_centered.png' width='60%'>
+<br>
 <b>Fig. 1. A histogram squashed to the left indicates that the range in your variable table is too large. Check the 'max' value and change it accordingly to discard probable outliers.</blockquote></b>
 
 <blockquote><img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Histogram_example1_variableLimits.png'></blockquote>
