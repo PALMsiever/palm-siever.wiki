@@ -10,15 +10,15 @@ A common and very robust way to correct for drift in localization microscopy is 
 
 # Details #
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/DriftCorrectionFiducial_screenshot.png' alt='Drift correction screenshot' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/DriftCorrectionFiducial_screenshot.png' alt='Drift correction screenshot' />
 
 To do drift correction, you must select one or more fiducials (click "Add fiducial"):
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/DriftCorrectionFiducial_selectedBead.png' alt='Selecting a bead' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/DriftCorrectionFiducial_selectedBead.png' alt='Selecting a bead' />
 
 Click "Correct drift!" to apply the correction. If you have ticked the "Show drift graph" box you should see something like the following:
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/DriftCorrectionFiducial_DriftPlot.png' alt='Drift plot' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/DriftCorrectionFiducial_DriftPlot.png' alt='Drift plot' />
 
 Important notes:
 
