@@ -1,5 +1,3 @@
-# The GUI #
-
 Here is a list of all commands in the GUI and additional help.
 
 | **Location** | **Command** | **Description** |
