@@ -23,7 +23,7 @@
 | getColormapName.m | cmap  |  getColormapName | handles |  ---  |
 | getDensity.m | density X  |  getDensity | handles |  ---  |
 | getF.m | frame  |  getF | handles |  ---  |
-| getFramebounds.m |  |  |  | [maxFrame](minFrame.md) = getFramebounds(handles) |
+| getFramebounds.m |  |  |  | [maxFrame](minFrame) = getFramebounds(handles) |
 | getGamma.m | gamma  |  getGamma | handles | Get the current gamma |
 | getID.m | frame  |  getID | handles |  ---  |
 | getLength.m | L  |  getLength | handles | Get the current radius |
