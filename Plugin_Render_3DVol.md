@@ -1,6 +1,6 @@
 # Introduction #
 
-This plugin calculates and renders 3D iso-surface volumes for 3D PALM data. The iso-surface value is automatically calculated using [Outsu's method](http://en.wikipedia.org/wiki/Otsu%27s_method), and can also be manually adjusted.
+This plugin calculates and renders 3D iso-surface volumes for 3D PALM data. The iso-surface value is automatically calculated using [Otsu's method](http://en.wikipedia.org/wiki/Otsu%27s_method), and can also be manually adjusted.
 
 # Details #
 
@@ -10,15 +10,15 @@ The plugin calculates a 3D iso-surface for the entire area displayed in the curr
 
 Load the test data, and zoom in on the indicated area:
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/Render3Dvol_FtsZ_example_data_screenshot_withZoom.png' width='400px' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Render3Dvol_FtsZ_example_data_screenshot_withZoom.png' width='400px' />
 
 to get something like this:
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/Render3D_vol_PS_Z-ring_zoom.png' width='150px' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Render3D_vol_PS_Z-ring_zoom.png' width='150px' />
 
 Open the 3D rendering plugin. You should see something like the following (the ring here has been rotated a little bit to show it off):
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/Render3D_vol_plugin_screenshot.png' width='400px' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Render3D_vol_plugin_screenshot.png' width='400px' />
 
 The [MATLAB camera toolbar](http://www.mathworks.ch/ch/help/matlab/visualize/view-control-with-the-camera-toolbar.html#f4-54139toolbar) at the top of the plugin allows rotation and zoom of the volume and manipulation of the lighting.
 
