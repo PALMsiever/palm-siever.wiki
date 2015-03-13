@@ -1,5 +1,3 @@
-# Rendering #
-
 Rendering is the way the data is displayed in the viewport. It translates the list of localizations into an image or a plot.
 
 PALMsiever currently provides the following rendering techniques.
