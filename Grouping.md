@@ -8,7 +8,7 @@ This two-step approach allows the user to check the validity of the grouping bef
 
 The main parameter is the maximum allowed distance between a molecule and its neighbour in a consecutive frame, **D**. This is usually kept in the order of the expected localization precision. The algorithm allows a molecule to blink, i.e. temporarily turn off and then on again, within a certain number of frames **dF**. Please refer to [1-2] for additional considerations for grouping.
 
-![https://palm-siever.googlecode.com/svn/wiki/images/Grouping.png](https://palm-siever.googlecode.com/svn/wiki/images/Grouping.png)
+![](https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Grouping.png)
 
 **The Grouping GUI, callable under Point/Group.**
 
