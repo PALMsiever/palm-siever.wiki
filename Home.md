@@ -2,21 +2,21 @@ The PALMsiever platform has been designed for the **visualization and analysis o
 
 Features:
   * [Rendering](Rendering) : histogram, smoothed histogram, scatter, delaunay, color-coded 3D
-  * [smart import of tabular data](Importing.md)
-  * [interactive slicing with any variable](Sieving.md)
-  * [plugins](Plugins.md)
+  * [smart import of tabular data](Importing)
+  * [interactive slicing with any variable](Sieving)
+  * [plugins](Plugins)
     * drift correction
     * density-based filtering
     * 3D iso-surface rendering
     * lots more...
 
-See the [Help](Help.md) page for the documention. Read the InstallationGuide to learn how to install and run the Software!
+See the [Help](Help) page for the documention. Read the InstallationGuide to learn how to install and run the Software!
 
-You can download a zipped version [here](https://palm-siever.googlecode.com/svn/downloads/palm-siever-140904.zip) (Last update [2014-09-04](ChangeLog.md)).
+You can download a zipped version [here](https://palm-siever.googlecode.com/svn/downloads/palm-siever-140904.zip) (Last update [2014-09-04](ChangeLog)).
 
-[Plugins](Plugins.md) can be easily developed using MATLAB (see [Extending](ExtendingPALMsiever.md)). Example data is available [here](https://palm-siever.googlecode.com/svn/downloads/palm-siever%20example_data-140820.zip) to get you started.
+[Plugins](Plugins) can be easily developed using MATLAB (see [Extending](ExtendingPALMsiever)). Example data is available [here](https://palm-siever.googlecode.com/svn/downloads/palm-siever%20example_data-140820.zip) to get you started.
 
-You can get started by following these screencasts showing how to install and run PALMsiever or reading the [QuickTour](QuickTour.md):
+You can get started by following these screencasts showing how to install and run PALMsiever or reading the [QuickTour](QuickTour):
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=IA-MEjS4Gp0' target='_blank'><img src='http://img.youtube.com/vi/IA-MEjS4Gp0/0.jpg' width='425' height=344 /></a>
 
