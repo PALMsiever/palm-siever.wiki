@@ -7,7 +7,7 @@ PALM-siever is a MATLAB application. At the moment, for some features it needs `
   1. Make sure `DipImage` is installed and remember the installation directory, which we will refer to as _DIP\_DIR_
   1. Download the public release version of [PALMsiever](https://drive.google.com/file/d/0B4HKt81OmiaJUzlEMzZqNTY2U0E/edit?usp=sharing) to a folder of your choice, _PALM\_DIR_. Alternatively, the development version can be downloaded here:
 ```
-svn checkout http://palm-siever.googlecode.com/svn/trunk/ palm-siever-read-only
+git clone git@github.com:tp81/palm-siever.git
 ```
   1. Open MATLAB
   1. Execute: (substitute _PALM\_DIR_ with the dir where you extracted palm-siever)
