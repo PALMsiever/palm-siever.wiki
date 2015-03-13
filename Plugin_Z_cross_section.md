@@ -8,11 +8,11 @@ We will use the example data "FtsZ-Dendra2 C crescentus live 3D 10 ms frame.mat"
 
 Launch the plugin 'Z\_cross-section' from the plugins menu:
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/Z_cross_section_pluginScreenshot.png' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Z_cross_section_pluginScreenshot.png' />
 
 Select a line along which to plot the cross-section, by clicking 'Select cross-section':
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/Z_cross_section_crossSectionSelection.png' width='500px' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Z_cross_section_crossSectionSelection.png' width='500px' />
 
 To select the _axial thickness of the cross-section_, edit the 'Thickness' box
 
@@ -20,6 +20,6 @@ The _cross-section line_ can be repositioned by selecting it with the mouse, or 
 
 Click 'Cross-section view' to switch to the view of the 2D cross-section:
 
-<img src='https://palm-siever.googlecode.com/svn/wiki/images/Z_cross_section_crossSectionView.png' width='300px' />
+<img src='https://raw.githubusercontent.com/tp81/palm-siever/wiki/images/Z_cross_section_crossSectionView.png' width='300px' />
 
 To return to the original XY view, click 'Reset to XY view'.
