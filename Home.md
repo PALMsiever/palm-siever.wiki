@@ -12,9 +12,9 @@ Features:
 
 See the [Help](Help) page for the documention. Read the InstallationGuide to learn how to install and run the Software!
 
-You can download a zipped version [here](https://palm-siever.googlecode.com/svn/downloads/palm-siever-140904.zip) (Last update [2014-09-04](ChangeLog)).
+You can download a zipped version [here](https://github.com/tp81/palm-siever/blob/downloads/palm-siever-140904.zip?raw=true) (Last update [2014-09-04](ChangeLog)).
 
-[Plugins](Plugins) can be easily developed using MATLAB (see [Extending](ExtendingPALMsiever)). Example data is available [here](https://palm-siever.googlecode.com/svn/downloads/palm-siever%20example_data-140820.zip) to get you started.
+[Plugins](Plugins) can be easily developed using MATLAB (see [Extending](ExtendingPALMsiever)). Example data is available [here](https://github.com/tp81/palm-siever/blob/downloads/palm-siever%20example_data-140820.zip?raw=true) to get you started.
 
 You can get started by following these screencasts showing how to install and run PALMsiever or reading the [QuickTour](QuickTour):
 
