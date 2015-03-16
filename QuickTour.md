@@ -18,7 +18,7 @@ You can import the tabular data using PALMsiever quite easily, through the FIle/
 
 
 **Exercise 1: Import an example dataset.**
-  1. Download the Tubulin example dataset from [here](https://palm-siever.googlecode.com/svn/example_data/Tubulin-Alexa647%20with%20fiducials.RapidStorm.txt).
+  1. Download the Tubulin example dataset from [here](https://github.com/tp81/palm-siever/blob/downloads/example_data/Tubulin-Alexa647%20with%20fiducials.RapidStorm.txt).
   1. Open PALMsiever
   1. Go to "File/Import/RapidSTORM" and select the file you just downloaded.
   1. After a few seconds, an image is going to appear on the screen of the dataset.
