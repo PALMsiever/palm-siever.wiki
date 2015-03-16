@@ -1,4 +1,5 @@
-  * [Homepage](Help)
+  * [Homepage](Home)
+  * [Help](Help)
   * [Who to ask for help](WhoToAsk)
   * User Guide
     * Installation
